@@ -1,4 +1,4 @@
-# XVista Tool 工具类脚本集
+# Starlight Tool 工具类脚本集
 
 作者：aoi-seirei-starlight|蓝灵星光
 
